@@ -1,0 +1,16 @@
+---
+triple:          'x86_64-apple-darwin'
+binary-path:     '/Users/taslimayoya/inet3101/inet3101-module4-assignment4/main'
+relocations:
+  - { offsetInCU: 0x26, offset: 0x26, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x0, symBinAddr: 0x100001270, symSize: 0x1C0 }
+  - { offsetInCU: 0x4D, offset: 0x4D, size: 0x8, addend: 0x0, symName: _main, symObjAddr: 0x0, symBinAddr: 0x100001270, symSize: 0x1C0 }
+  - { offsetInCU: 0x94, offset: 0x94, size: 0x8, addend: 0x0, symName: _initSeats, symObjAddr: 0x1C0, symBinAddr: 0x100001430, symSize: 0xB0 }
+  - { offsetInCU: 0xD4, offset: 0xD4, size: 0x8, addend: 0x0, symName: _loadSeats, symObjAddr: 0x270, symBinAddr: 0x1000014E0, symSize: 0x80 }
+  - { offsetInCU: 0x122, offset: 0x122, size: 0x8, addend: 0x0, symName: _flightMenu, symObjAddr: 0x2F0, symBinAddr: 0x100001560, symSize: 0x190 }
+  - { offsetInCU: 0x162, offset: 0x162, size: 0x8, addend: 0x0, symName: _saveSeats, symObjAddr: 0x480, symBinAddr: 0x1000016F0, symSize: 0x70 }
+  - { offsetInCU: 0x1A2, offset: 0x1A2, size: 0x8, addend: 0x0, symName: _countEmptySeats, symObjAddr: 0x4F0, symBinAddr: 0x100001760, symSize: 0x60 }
+  - { offsetInCU: 0x1F4, offset: 0x1F4, size: 0x8, addend: 0x0, symName: _showEmptySeats, symObjAddr: 0x550, symBinAddr: 0x1000017C0, symSize: 0x80 }
+  - { offsetInCU: 0x234, offset: 0x234, size: 0x8, addend: 0x0, symName: _showAlphabeticalSeats, symObjAddr: 0x5D0, symBinAddr: 0x100001840, symSize: 0x240 }
+  - { offsetInCU: 0x2DC, offset: 0x2DC, size: 0x8, addend: 0x0, symName: _assignSeat, symObjAddr: 0x810, symBinAddr: 0x100001A80, symSize: 0x120 }
+  - { offsetInCU: 0x30E, offset: 0x30E, size: 0x8, addend: 0x0, symName: _deleteSeat, symObjAddr: 0x930, symBinAddr: 0x100001BA0, symSize: 0x101 }
+...
